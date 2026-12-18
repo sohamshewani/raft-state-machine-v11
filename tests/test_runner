@@ -1,0 +1,11 @@
+import unittest
+from src.main.java.com.example.raft.RaftNode import RaftNode
+
+
+class TestRaftNode(unittest.TestCase):
+    def test_node_initialization(self):
+        node = RaftNode('node1', ['node1', 'node2', 'node3'], 10000)
+        self.assertIsNotNone(node)
+
+if __name__ == '__main__':
+    unittest.main()
